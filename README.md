@@ -66,12 +66,30 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 
 ## 下载与安装
 
-1. 从 [Releases](https://github.com/Mstwob/still-monika/releases/latest) 下载 `Still-Monika-Setup.exe`（约 252 MB）。
+1. 从 [Releases](https://github.com/Mstwob/still-monika/releases/latest) 下载 `Still-Monika-Setup.exe`（约 252 MB）。无法访问 GitHub 时（例如在中国大陆），请参阅下方的「镜像下载」。
 2. 运行安装程序。如果 Windows 显示「Windows 已保护你的电脑」，请参阅[常见问题](#常见问题)。
 3. 按照安装向导操作。所需组件已包含在安装程序中，安装时无需联网，也无需管理员权限。
 4. 安装完成后程序自动启动。在「设置」页填写模型服务的 API 密钥，然后单击「保存并重启」。
 
 以后可从「开始」菜单启动 Still Monika。卸载请使用 Windows 设置中的「应用」，记忆和设置会保留在本机。
+
+<details>
+<summary>镜像下载（无法访问 GitHub 时使用）</summary>
+
+以下为第三方公共镜像，内容取自本项目的 GitHub 发布页，可用性不作保证：
+
+- [镜像一（gh-proxy.com）](https://gh-proxy.com/https://github.com/Mstwob/still-monika/releases/latest/download/Still-Monika-Setup.exe)
+- [镜像二（ghproxy.net）](https://ghproxy.net/https://github.com/Mstwob/still-monika/releases/latest/download/Still-Monika-Setup.exe)
+
+镜像并非由作者运营。下载后请核对文件，再运行安装程序：在下载文件夹中打开 PowerShell，运行以下命令，结果应与 [Releases](https://github.com/Mstwob/still-monika/releases/latest) 页面公布的 SHA-256 一致。当前安装程序的 SHA-256 为：
+
+`d3ea4269231d0377b5ab7c7783523a87e62baf30df0542afc5eace9d02b8f8fd`
+
+```powershell
+Get-FileHash .\Still-Monika-Setup.exe
+```
+
+</details>
 
 <details>
 <summary>使用压缩包安装</summary>
@@ -90,15 +108,15 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 | Ctrl+Alt+X | 停止 |
 | Ctrl+Alt+C | 打开窗口并输入文字 |
 
-程序每日检查一次更新，仅在用户确认后安装。完整说明见安装目录中的「使用说明.txt」。
+程序每日检查一次更新，仅在用户确认后安装。无法连接 GitHub 或下载过慢时，自动改用公共镜像，无需设置（2026.12.29.2 及以后版本）；使用 2026.12.29 版时，请先在「全部设置 → 软件更新 → 更新下载镜像」中填写 `https://gh-proxy.com/`，保存并重启后再检查更新。完整说明见安装目录中的「使用说明.txt」。
 
 ## 隐私与安全
 
 - **数据保存在本机**：记忆、对话和密钥均保存在用户的电脑上，作者不收集任何数据。
 - **会发送给第三方的内容**：使用在线模型、云端语音、Telegram 或外部服务时，对话内容以及相关的截图、文件和录音会发送给用户所选的服务商。
 - **默认语音合成**：未填写其他语音服务的密钥时，朗读使用微软的在线语音（edge-tts），需要朗读的回复文字会发送给微软。文字对话的回复默认不朗读。
-- **其他网络连接**：检查更新时访问 GitHub；下载组件和语音模型时访问官方下载源或镜像。
-- **执行前确认**：无法确认为只读的命令须经用户确认，确认窗口显示命令原文。也可启用命令沙箱，使此类命令在无网络、不能读取用户文件的环境中运行。
+- **其他网络连接**：检查更新时访问 GitHub，无法连接时访问第三方公共镜像（镜像可获知您的 IP 地址，下载的更新均须通过签名验证，可在设置中停用）；下载组件和语音模型时访问官方下载源或镜像。
+- **执行前确认**：删除或覆盖已有文件、向外发送内容、安装或卸载软件、修改系统设置、结束程序、读取密码和密钥等敏感操作须经用户确认，确认窗口显示命令原文；新建文件、复制、打开程序等日常操作直接执行。识别依据是命令的写法，可能存在遗漏。也可启用命令沙箱，使无法识别的命令在无网络、不能读取用户文件的环境中运行。
 - **读屏黑名单**：密码管理器、聊天软件，以及标题含有网银、支付等关键词的窗口在截图中遮盖。识别依据是程序名和窗口标题，可能存在遗漏，名单可自行修改。
 - **风险提示**：本程序能够执行命令并控制键盘和鼠标，模型可能出现误判。请在确认前查看具体内容，并备份重要文件。
 

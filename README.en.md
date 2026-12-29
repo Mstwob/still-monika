@@ -66,12 +66,30 @@ Python is included, so nothing else needs to be installed first. If you use loca
 
 The installer is in Chinese; the English meaning of each button is given in parentheses.
 
-1. Download `Still-Monika-Setup.exe` (about 252 MB) from [Releases](https://github.com/Mstwob/still-monika/releases/latest).
+1. Download `Still-Monika-Setup.exe` (about 252 MB) from [Releases](https://github.com/Mstwob/still-monika/releases/latest). If you cannot reach GitHub, see "Mirror downloads" below.
 2. Run the installer. If Windows shows "Windows protected your PC," see the [FAQ](#faq).
 3. Follow the steps: click 下一步 (Next), choose 我同意此协议 (I accept the agreement), and then click 安装 (Install). All required components are included, so neither an internet connection nor administrator rights are needed during installation.
 4. Click 完成 (Finish), and the app starts. On the 设置 (Settings) page, enter the API key for your model service, then click 保存并重启 (Save and restart).
 
 After that, start Still Monika from the Start menu. To uninstall it, use **Apps** in Windows Settings; your memories and settings stay on your PC.
+
+<details>
+<summary>Mirror downloads (if you cannot reach GitHub)</summary>
+
+These are public third-party mirrors of this project's GitHub release page. Their availability is not guaranteed.
+
+- [Mirror 1 (gh-proxy.com)](https://gh-proxy.com/https://github.com/Mstwob/still-monika/releases/latest/download/Still-Monika-Setup.exe)
+- [Mirror 2 (ghproxy.net)](https://ghproxy.net/https://github.com/Mstwob/still-monika/releases/latest/download/Still-Monika-Setup.exe)
+
+The author does not run these mirrors, so check the file before you run it. Open PowerShell in your download folder and run the command below. The result should match the SHA-256 published on the [Releases](https://github.com/Mstwob/still-monika/releases/latest) page. For the current installer, it is:
+
+`d3ea4269231d0377b5ab7c7783523a87e62baf30df0542afc5eace9d02b8f8fd`
+
+```powershell
+Get-FileHash .\Still-Monika-Setup.exe
+```
+
+</details>
 
 <details>
 <summary>Install from the ZIP file instead</summary>
@@ -90,15 +108,15 @@ If you cannot run the installer, download `Monika-windows.zip` (about 63 MB) ins
 | Ctrl+Alt+X | Stop |
 | Ctrl+Alt+C | Open the window and type |
 
-The app checks for updates once a day and installs them only after you confirm. The full guide, `使用说明.txt`, is in the installation folder (in Chinese).
+The app checks for updates once a day and installs them only after you confirm. From version 2026.12.29.2, it switches to a public mirror automatically if GitHub is unreachable or slow. The full guide, `使用说明.txt`, is in the installation folder (in Chinese).
 
 ## Privacy and security
 
 - **Your data stays on your computer.** Memories, conversations, and API keys are stored locally. The author does not collect any data.
 - **What is sent to third parties:** When you use an online model, cloud speech, Telegram, or a connected service, your conversations and any related screenshots, files, and recordings are sent to the providers you choose.
 - **Default text-to-speech:** If you have not entered a key for another speech service, spoken replies use Microsoft's online voices (edge-tts), and the text to be spoken is sent to Microsoft. Replies to typed messages are not read aloud by default.
-- **Other connections:** The app contacts GitHub to check for updates, and official servers or mirrors to download components and speech models.
-- **Confirmation before running commands:** Any command that cannot be confirmed as read-only requires your approval, and the prompt shows the exact command. You can also turn on a sandbox that runs such commands without network access and without access to your files.
+- **Other connections:** The app contacts GitHub to check for updates, or a public third-party mirror if GitHub is unreachable (the mirror can see your IP address; every update must pass signature verification, and you can turn mirrors off in Settings). It also contacts official servers or mirrors to download components and speech models.
+- **Confirmation before running commands:** Sensitive actions require your approval, and the prompt shows the exact command. These include deleting or overwriting existing files, sending data out, installing or removing software, changing system settings, closing programs, and reading passwords or keys. Everyday actions such as creating files, copying, and opening programs run directly. Commands are recognized by how they are written, so some may be missed. You can also turn on a sandbox that runs unrecognized commands without network access and without access to your files.
 - **Screenshot blocklist:** Password managers, chat apps, and windows whose titles contain keywords such as "bank" or "PayPal" are blacked out in screenshots. Matching is based on app names and window titles, so some windows may be missed. You can edit the list.
 - **Please be careful:** This app can run commands and control your keyboard and mouse, and the model can make mistakes. Read each prompt before approving it, and back up important files.
 
