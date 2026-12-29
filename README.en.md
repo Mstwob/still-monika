@@ -66,7 +66,7 @@ Python is included, so nothing else needs to be installed first. If you use loca
 
 The installer is in Chinese; the English meaning of each button is given in parentheses.
 
-1. Download `Still-Monika-Setup.exe` (about 72 MB) from [Releases](https://github.com/Mstwob/still-monika/releases/latest).
+1. Download `Still-Monika-Setup.exe` (about 71 MB) from [Releases](https://github.com/Mstwob/still-monika/releases/latest).
 2. Run the installer. If Windows shows "Windows protected your PC," see the [FAQ](#faq).
 3. Follow the steps: click 下一步 (Next), choose 我同意此协议 (I accept the agreement), and then click 安装 (Install). The installer downloads about 200 MB of components and switches to a mirror in China automatically if the official server is slow. Administrator rights are not required.
 4. Click 完成 (Finish), and the app starts. On the 设置 (Settings) page, enter the API key for your model service, then click 保存并重启 (Save and restart).

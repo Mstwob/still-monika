@@ -66,7 +66,7 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 
 ## 下载与安装
 
-1. 从 [Releases](https://github.com/Mstwob/still-monika/releases/latest) 下载 `Still-Monika-Setup.exe`（约 72 MB）。
+1. 从 [Releases](https://github.com/Mstwob/still-monika/releases/latest) 下载 `Still-Monika-Setup.exe`（约 71 MB）。
 2. 运行安装程序。如果 Windows 显示「Windows 已保护你的电脑」，请参阅[常见问题](#常见问题)。
 3. 按照安装向导操作。安装过程中需要下载约 200 MB 组件，官方下载源较慢时自动改用国内镜像；无需管理员权限。
 4. 安装完成后程序自动启动。在「设置」页填写模型服务的 API 密钥，然后单击「保存并重启」。
