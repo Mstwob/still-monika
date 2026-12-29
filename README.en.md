@@ -16,8 +16,6 @@ By [Mstwob](https://github.com/Mstwob) · Developed with Claude
 
 Still Monika is a desktop app that runs locally on your Windows PC. Monika chats with you by text or voice, remembers what you talk about, and, with your permission, can read your screen, operate your computer, and work with your files. Companion and assistant are the same character; there is no mode to switch.
 
-> **The first package has not been released yet.** Once released, it will be available on the [Releases](https://github.com/Mstwob/still-monika/releases) page of this repository.
-
 > **The interface, the user guide, and Monika's default persona are in Chinese.** There is no English interface at this time, and conversations in English have not been systematically tested.
 
 <table>
@@ -66,12 +64,25 @@ Python is included, so nothing else needs to be installed first. If you use loca
 
 ## Download and installation
 
-File names and buttons are in Chinese; the English meaning is given in parentheses.
+The installer is in Chinese; the English meaning of each button is given in parentheses.
 
-1. Download `Monika-windows.zip` (about 63 MB) from [Releases](https://github.com/Mstwob/still-monika/releases).
-2. Right-click the ZIP file, choose **Properties**, check **Unblock** near the bottom, and click **OK**. Then right-click it again and choose **Extract All**. Do not run anything from inside the ZIP file.
-3. Run `安装.bat` (Install). When asked whether to install the avatar window, type `y` and press Enter (downloads about 151 MB). If the official download server is slow, the installer switches to a mirror in China automatically.
-4. Run `启动.bat` (Start). On the 设置 (Settings) page, enter the API key for your model service, then click 保存并重启 (Save and restart).
+1. Download `Still-Monika-Setup.exe` (about 72 MB) from [Releases](https://github.com/Mstwob/still-monika/releases/latest).
+2. Run the installer. If Windows shows "Windows protected your PC," see the [FAQ](#faq).
+3. Follow the steps: click 下一步 (Next), choose 我同意此协议 (I accept the agreement), and then click 安装 (Install). The installer downloads about 200 MB of components and switches to a mirror in China automatically if the official server is slow. Administrator rights are not required.
+4. Click 完成 (Finish), and the app starts. On the 设置 (Settings) page, enter the API key for your model service, then click 保存并重启 (Save and restart).
+
+After that, start Still Monika from the Start menu. To uninstall it, use **Apps** in Windows Settings; your memories and settings stay on your PC.
+
+<details>
+<summary>Install from the ZIP file instead</summary>
+
+If you cannot run the installer, download `Monika-windows.zip`:
+
+1. Right-click the ZIP file, choose **Properties**, check **Unblock** near the bottom, and click **OK**. Then right-click it again and choose **Extract All**. Do not run anything from inside the ZIP file.
+2. Run `安装.bat` (Install). When asked whether to install the avatar window, type `y` and press Enter.
+3. Run `启动.bat` (Start). To shut everything down, run `停止.bat` (Stop).
+
+</details>
 
 | Hotkey | Action |
 |---|---|
@@ -79,7 +90,7 @@ File names and buttons are in Chinese; the English meaning is given in parenthes
 | Ctrl+Alt+X | Stop |
 | Ctrl+Alt+C | Open the window and type |
 
-To shut everything down, run `停止.bat` (Stop). The app checks for updates once a day and installs them only after you confirm. The full guide, `使用说明.txt`, is in the installation folder (in Chinese).
+The app checks for updates once a day and installs them only after you confirm. The full guide, `使用说明.txt`, is in the installation folder (in Chinese).
 
 ## Privacy and security
 

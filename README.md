@@ -20,8 +20,6 @@
 
 Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音对话，具备长期记忆，并可在用户许可下读取屏幕、操作电脑和处理文件。陪伴与工作由同一人格完成，无需切换模式。
 
-> **首个安装包尚未发布。** 发布后可在本仓库的 [Releases](https://github.com/Mstwob/still-monika/releases) 页面下载。
-
 <table>
 <tr>
 <td width="25%"><img src="images/avatar.png" alt="由粒子构成的桌面形象"></td>
@@ -68,10 +66,23 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 
 ## 下载与安装
 
-1. 从 [Releases](https://github.com/Mstwob/still-monika/releases) 下载 `Monika-windows.zip`（约 63 MB）。
-2. 右键单击压缩包，选择「属性」，勾选「解除锁定」并单击「确定」，然后选择「全部解压缩」。请勿在压缩包内直接运行文件。
-3. 运行「安装.bat」。提示安装形象窗口时，输入 `y`（需下载约 151 MB）。官方下载源较慢时，自动改用国内镜像。
-4. 运行「启动.bat」，在「设置」页填写模型服务的 API 密钥，然后单击「保存并重启」。
+1. 从 [Releases](https://github.com/Mstwob/still-monika/releases/latest) 下载 `Still-Monika-Setup.exe`（约 72 MB）。
+2. 运行安装程序。如果 Windows 显示「Windows 已保护你的电脑」，请参阅[常见问题](#常见问题)。
+3. 按照安装向导操作。安装过程中需要下载约 200 MB 组件，官方下载源较慢时自动改用国内镜像；无需管理员权限。
+4. 安装完成后程序自动启动。在「设置」页填写模型服务的 API 密钥，然后单击「保存并重启」。
+
+以后可从「开始」菜单启动 Still Monika。卸载请使用 Windows 设置中的「应用」，记忆和设置会保留在本机。
+
+<details>
+<summary>使用压缩包安装</summary>
+
+如果无法运行安装程序，可下载 `Monika-windows.zip`：
+
+1. 右键单击压缩包，选择「属性」，勾选「解除锁定」并单击「确定」，然后选择「全部解压缩」。请勿在压缩包内直接运行文件。
+2. 运行「安装.bat」。提示安装形象窗口时，输入 `y`。
+3. 运行「启动.bat」。停止程序请运行「停止.bat」。
+
+</details>
 
 | 快捷键 | 作用 |
 |---|---|
