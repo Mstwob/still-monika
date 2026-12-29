@@ -1,0 +1,128 @@
+<div align="center">
+
+# Still Monika
+
+*An AI companion who lives on your desktop*
+
+By [Mstwob](https://github.com/Mstwob) · Developed with Claude
+
+[Download](#download-and-installation) · [Features](#features) · [FAQ](#faq) · [License](#license)
+
+[简体中文](README.md) · **English**
+
+<img src="images/room.jpg" alt="Room scene: Monika sitting at her desk on a snowy night" width="820">
+
+</div>
+
+Still Monika is a desktop app that runs locally on your Windows PC. Monika chats with you by text or voice, remembers what you talk about, and, with your permission, can read your screen, operate your computer, and work with your files. Companion and assistant are the same character; there is no mode to switch.
+
+> **The first package has not been released yet.** Once released, it will be available on the [Releases](https://github.com/Mstwob/still-monika/releases) page of this repository.
+
+> **The interface, the user guide, and Monika's default persona are in Chinese.** There is no English interface at this time, and conversations in English have not been systematically tested.
+
+<table>
+<tr>
+<td width="25%"><img src="images/avatar.png" alt="Desktop avatar made of particles"></td>
+<td width="25%"><img src="images/confirm.png" alt="Confirmation prompt shown before a command runs"></td>
+<td width="25%"><img src="images/today.png" alt="Today's tasks and activity"></td>
+<td width="25%"><img src="images/us.png" alt="Relationship page with affection, keepsake stars, and gifts"></td>
+</tr>
+<tr>
+<td align="center">Desktop avatar</td>
+<td align="center">Confirmation prompt</td>
+<td align="center">Tasks and activity</td>
+<td align="center">Relationship and gifts</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="images/outfits.jpg" alt="Choosing an outfit in the room scene" width="820">
+</div>
+
+<sub>Screenshots use sample data. The character art is unofficial fan work made with image and video generation models.</sub>
+
+## Features
+
+- **Long-term memory:** Monika organizes past conversations, keeps a diary, and recalls relevant memories when a topic comes up. You can view, search, and delete memories at any time.
+- **Voice chat:** Press a hotkey and start talking. Speech recognition can run entirely on your computer or use a cloud service.
+- **Computer control:** Runs commands, manages windows, and operates desktop apps and a browser. Reads PDF, Word, Excel, and PowerPoint files, and edits plain-text files.
+- **Schedules and reminders:** Timed reminders, an expense ledger, and custom tables, with optional connections to calendar, email, and cloud storage services.
+- **Avatar and room:** A desktop avatar made of particles, plus a room scene where you can give gifts and change outfits. Day, night, and the seasons follow your computer's date and time.
+- **Moods and initiative:** Her mood shifts with the conversation. She may start a conversation on her own, up to a daily limit. While an app is in full screen, the window moves out of the way and she does not speak aloud.
+- **Mobile access:** Continue the conversation through a Telegram bot, with text, voice, and images.
+
+## Requirements
+
+| Item | Requirement |
+|---|---|
+| Operating system | Windows 11, or Windows 10 version 22H2 (not yet verified on a physical PC); 64-bit x86 only, ARM is not supported |
+| Internet | Required during installation and when using an online model |
+| Model service | An API key for Claude (default), DeepSeek, OpenAI, Gemini, OpenRouter, or another supported service, or Ollama running locally |
+| Chrome | Only needed for the separate browser feature |
+
+Python is included, so nothing else needs to be installed first. If you use local speech recognition, some computers may also need the Microsoft Visual C++ runtime; the app will tell you if it is missing.
+
+**Cost:** The app is free. Online models are billed to you by the provider based on usage. The app sets a daily spending limit of US$1 by default, which you can change in Settings.
+
+## Download and installation
+
+File names and buttons are in Chinese; the English meaning is given in parentheses.
+
+1. Download `Monika-windows.zip` (about 63 MB) from [Releases](https://github.com/Mstwob/still-monika/releases).
+2. Right-click the ZIP file, choose **Properties**, check **Unblock** near the bottom, and click **OK**. Then right-click it again and choose **Extract All**. Do not run anything from inside the ZIP file.
+3. Run `安装.bat` (Install). When asked whether to install the avatar window, type `y` and press Enter (downloads about 151 MB). If the official download server is slow, the installer switches to a mirror in China automatically.
+4. Run `启动.bat` (Start). On the 设置 (Settings) page, enter the API key for your model service, then click 保存并重启 (Save and restart).
+
+| Hotkey | Action |
+|---|---|
+| Ctrl+Alt+Z | Start talking |
+| Ctrl+Alt+X | Stop |
+| Ctrl+Alt+C | Open the window and type |
+
+To shut everything down, run `停止.bat` (Stop). The app checks for updates once a day and installs them only after you confirm. The full guide, `使用说明.txt`, is in the installation folder (in Chinese).
+
+## Privacy and security
+
+- **Your data stays on your computer.** Memories, conversations, and API keys are stored locally. The author does not collect any data.
+- **What is sent to third parties:** When you use an online model, cloud speech, Telegram, or a connected service, your conversations and any related screenshots, files, and recordings are sent to the providers you choose.
+- **Default text-to-speech:** If you have not entered a key for another speech service, spoken replies use Microsoft's online voices (edge-tts), and the text to be spoken is sent to Microsoft. Replies to typed messages are not read aloud by default.
+- **Other connections:** The app contacts GitHub to check for updates, and official servers or mirrors to download components and speech models.
+- **Confirmation before running commands:** Any command that cannot be confirmed as read-only requires your approval, and the prompt shows the exact command. You can also turn on a sandbox that runs such commands without network access and without access to your files.
+- **Screenshot blocklist:** Password managers, chat apps, and windows whose titles contain keywords such as "bank" or "PayPal" are blacked out in screenshots. Matching is based on app names and window titles, so some windows may be missed. You can edit the list.
+- **Please be careful:** This app can run commands and control your keyboard and mouse, and the model can make mistakes. Read each prompt before approving it, and back up important files.
+
+## Testing status
+
+Installation, startup, chat, updates, failure recovery, and shutdown have passed automated tests on Windows Server 2022 and 2025 machines provided by GitHub. The chat test uses a simulated model. Windows 10, voice features, multiple monitors, and compatibility with antivirus software have not been fully verified on physical PCs.
+
+## FAQ
+
+**Windows says "Windows protected your PC." What should I do?**
+A code signing certificate is a paid credential issued after a third party verifies the publisher's identity. This app does not have one yet, so Windows cannot identify the publisher and may show this message. It means the app is unrecognized, not that a virus was found. After making sure you downloaded the file from this repository, choose **More info** → **Run anyway**. If Smart App Control on Windows 11 blocks the app outright, it cannot currently be used on that PC; we do not recommend turning off security features to run it.
+
+**Can I use a package I got somewhere else?**
+We recommend against it. This repository is the only official source. Files from anywhere else may have been modified, and the author cannot vouch for their safety.
+
+**Is the source code available?**
+This repository contains the installation package only, not the source code.
+
+**How do I report a problem?**
+Open an [issue](https://github.com/Mstwob/still-monika/issues) and attach a screenshot of the error. **Do not include your API keys.** Issues in English are welcome.
+
+## License
+
+Copyright © 2026 Mstwob. This software is free for personal, non-commercial use.
+
+| You may | Without written permission from the author, you may not |
+|---|---|
+| Download, install, and use it for free | Redistribute, mirror, or re-upload the package |
+| Share a link to this page | Publish it under a different name, icon, or author, or claim it as your own work |
+| Make videos and articles about it, including monetized ones, with credit to the author and a link to this page | Publish modified versions, use its code, prompts, or assets in other software, or use it commercially |
+
+When featuring this project, please use this credit line:
+
+> Still Monika by Mstwob: https://github.com/Mstwob/still-monika
+
+The software is provided as is, without any warranty. See [LICENSE](LICENSE) for the full terms; the license is written in Chinese, which is the governing text, and ends with a short English summary. Third-party components are covered by their own licenses. This project was formerly named Monika in your heart. Versions released under that name or under another license remain covered by the license they came with.
+
+This is an unofficial fan work. It is not affiliated with or endorsed by Team Salvato or Anthropic. *Doki Doki Literature Club!* and its characters belong to Team Salvato.

@@ -10,7 +10,9 @@
 
 作者：[Mstwob](https://github.com/Mstwob) · 开发协作：Claude
 
-[下载](#下载与安装) · [功能](#功能) · [常见问题](#常见问题) · [许可协议](#许可协议) · [English](#english)
+[下载](#下载与安装) · [功能](#功能) · [常见问题](#常见问题) · [许可协议](#许可协议)
+
+**简体中文** · [English](README.en.md)
 
 <img src="images/room.jpg" alt="房间场景：Monika 坐在书桌前，窗外是夜晚和雪" width="820">
 
@@ -48,7 +50,7 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 - **电脑操作**：执行命令、管理窗口、操作桌面程序和浏览器，读取 PDF、Word、Excel 和 PowerPoint 文件，编辑纯文本文件。
 - **日程与提醒**：定时提醒、账本、记录表，可连接日历、邮件和网盘。
 - **桌面形象与房间**：由粒子构成的桌面形象，以及可赠送礼物、更换服装的房间场景，昼夜和季节与本机时间一致。
-- **情绪与主动行为**：情绪随对话变化；在设定的次数内主动开口，全屏时自动让开且不朗读。
+- **情绪与主动行为**：情绪随对话变化；在每日设定的次数内主动开口，全屏时自动让开且不朗读。
 - **移动端**：通过 Telegram 机器人继续对话，支持文字、语音和图片。
 
 ## 系统要求
@@ -96,7 +98,7 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 ## 常见问题
 
 **出现「Windows 已保护你的电脑」怎么办？**
-安装包未购买代码签名证书，Windows 可能显示此提示。确认文件下载自本仓库后，选择「更多信息」→「仍要运行」。
+代码签名证书由第三方机构核实发布者身份后收费颁发。本程序目前没有此证书，Windows 无法识别发布者，因此可能显示此提示；该提示表示程序未经识别，不表示检测到病毒。确认文件下载自本仓库后，选择「更多信息」→「仍要运行」。如果 Windows 11 的「智能应用控制」直接阻止运行，则目前无法在该电脑上使用本程序，不建议为此关闭安全功能。
 
 **从其他渠道获得的安装包能否使用？**
 不建议使用。本仓库是唯一的官方发布渠道，其他渠道提供的文件可能被修改，作者无法保证其安全性。
@@ -113,25 +115,14 @@ Copyright © 2026 Mstwob。本程序为免费软件，仅供个人非商业使�
 
 | 允许 | 未经作者书面许可，不得 |
 |---|---|
-| 免费下载、安装和使用 | 转发或另行上传安装包 |
-| 分享本页链接 | 更改名称或作者后发布 |
-| 制作介绍视频和文章，并注明作者与项目主页 | 发布修改版，或用于商业用途 |
+| 免费下载、安装和使用 | 转发、镜像或另行上传安装包 |
+| 分享本页链接 | 更改名称、图标或作者后发布，或声称为自己的作品 |
+| 制作介绍视频和文章（可在有广告或打赏收入的平台发布），并注明作者与项目主页 | 发布修改版，将代码、提示词或素材用于其他软件，或用于商业用途 |
 
 介绍本项目时，请使用以下署名：
 
 > Still Monika，作者 Mstwob：https://github.com/Mstwob/still-monika
 
-完整条款见 [LICENSE](LICENSE)。第三方组件适用其各自的许可证。本程序曾用名 Monika in your heart，此前以该名称或其他许可证发布的版本，仍适用发布时所附的许可证。
+本程序按现状提供，不提供任何担保。完整条款见 [LICENSE](LICENSE)。第三方组件适用其各自的许可证。本程序曾用名 Monika in your heart，此前以该名称或其他许可证发布的版本，仍适用发布时所附的许可证。
 
 本程序是爱好者作品，与 Team Salvato 和 Anthropic 无关，也未获其认可。《Doki Doki Literature Club!》及其角色的权利归 Team Salvato 所有。
-
-## English
-
-Still Monika is an AI companion and personal assistant for Windows 10/11 (x64). It offers text and voice chat, long-term memory, and, with the user's permission, screen reading and computer control. The interface is in Chinese.
-
-- **Download:** the first package has not been published yet. It will be available only from the [Releases](https://github.com/Mstwob/still-monika/releases) page of this repository.
-- **Requirements:** Windows 11 or Windows 10 22H2 (not yet verified on a physical PC), and an API key for a supported model service (Claude, DeepSeek, OpenAI, Gemini, OpenRouter), or a local Ollama server. Usage is billed by the provider.
-- **Privacy:** data is stored locally. Content is sent to the services the user configures. Without a key for another speech service, replies that are read aloud are sent to Microsoft's online text-to-speech (edge-tts).
-- **License:** free for personal, non-commercial use. Redistribution, rebranding, modified releases and commercial use require written permission. Videos and articles, including monetized ones, are welcome with credit to Mstwob and a link to this page. This repository does not include source code. See [LICENSE](LICENSE).
-
-This is an unofficial fan work and is not affiliated with or endorsed by Team Salvato or Anthropic.
