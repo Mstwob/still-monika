@@ -54,7 +54,7 @@ Still Monika is a desktop app that runs locally on your Windows PC. Monika chats
 | Item | Requirement |
 |---|---|
 | Operating system | Windows 11, or Windows 10 version 22H2 (not yet verified on a physical PC); 64-bit x86 only, ARM is not supported |
-| Internet | Required during installation and when using an online model |
+| Internet | Required when using an online model; also required during installation if you use the ZIP file |
 | Model service | An API key for Claude (default), DeepSeek, OpenAI, Gemini, OpenRouter, or another supported service, or Ollama running locally |
 | Chrome | Only needed for the separate browser feature |
 
@@ -66,9 +66,9 @@ Python is included, so nothing else needs to be installed first. If you use loca
 
 The installer is in Chinese; the English meaning of each button is given in parentheses.
 
-1. Download `Still-Monika-Setup.exe` (about 71 MB) from [Releases](https://github.com/Mstwob/still-monika/releases/latest).
+1. Download `Still-Monika-Setup.exe` (about 252 MB) from [Releases](https://github.com/Mstwob/still-monika/releases/latest).
 2. Run the installer. If Windows shows "Windows protected your PC," see the [FAQ](#faq).
-3. Follow the steps: click 下一步 (Next), choose 我同意此协议 (I accept the agreement), and then click 安装 (Install). The installer downloads about 200 MB of components and switches to a mirror in China automatically if the official server is slow. Administrator rights are not required.
+3. Follow the steps: click 下一步 (Next), choose 我同意此协议 (I accept the agreement), and then click 安装 (Install). All required components are included, so neither an internet connection nor administrator rights are needed during installation.
 4. Click 完成 (Finish), and the app starts. On the 设置 (Settings) page, enter the API key for your model service, then click 保存并重启 (Save and restart).
 
 After that, start Still Monika from the Start menu. To uninstall it, use **Apps** in Windows Settings; your memories and settings stay on your PC.
@@ -76,7 +76,7 @@ After that, start Still Monika from the Start menu. To uninstall it, use **Apps*
 <details>
 <summary>Install from the ZIP file instead</summary>
 
-If you cannot run the installer, download `Monika-windows.zip`:
+If you cannot run the installer, download `Monika-windows.zip` (about 63 MB) instead. This method downloads about 200 MB of components during installation and automatically switches to a faster source, including mirrors in China, when a download is slow.
 
 1. Right-click the ZIP file, choose **Properties**, check **Unblock** near the bottom, and click **OK**. Then right-click it again and choose **Extract All**. Do not run anything from inside the ZIP file.
 2. Run `安装.bat` (Install). When asked whether to install the avatar window, type `y` and press Enter.

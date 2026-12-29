@@ -56,19 +56,19 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 | 项目 | 要求 |
 |---|---|
 | 操作系统 | Windows 11，或 Windows 10（22H2，尚未在实体电脑上验证）；64 位 x86，不支持 ARM |
-| 网络 | 安装时需要下载组件，使用在线模型时需要联网 |
+| 网络 | 使用在线模型时需要联网；使用压缩包安装时还需下载组件 |
 | 模型服务 | Claude（默认）、DeepSeek、OpenAI、Gemini、OpenRouter 等服务的 API 密钥，或本机运行的 Ollama |
 | Chrome | 仅使用独立浏览器功能时需要 |
 
-安装包已内置 Python，无需预先安装其他软件。使用本地语音识别时，部分电脑可能需要另行安装 Microsoft Visual C++ 运行库，程序会给出提示。
+安装程序已内置 Python，无需预先安装其他软件。使用本地语音识别时，部分电脑可能需要另行安装 Microsoft Visual C++ 运行库，程序会给出提示。
 
 **费用**：本程序免费。在线模型由服务商按用量向用户收费，程序默认将每日费用上限设为 1 美元，可在设置中更改。
 
 ## 下载与安装
 
-1. 从 [Releases](https://github.com/Mstwob/still-monika/releases/latest) 下载 `Still-Monika-Setup.exe`（约 71 MB）。
+1. 从 [Releases](https://github.com/Mstwob/still-monika/releases/latest) 下载 `Still-Monika-Setup.exe`（约 252 MB）。
 2. 运行安装程序。如果 Windows 显示「Windows 已保护你的电脑」，请参阅[常见问题](#常见问题)。
-3. 按照安装向导操作。安装过程中需要下载约 200 MB 组件，官方下载源较慢时自动改用国内镜像；无需管理员权限。
+3. 按照安装向导操作。所需组件已包含在安装程序中，安装时无需联网，也无需管理员权限。
 4. 安装完成后程序自动启动。在「设置」页填写模型服务的 API 密钥，然后单击「保存并重启」。
 
 以后可从「开始」菜单启动 Still Monika。卸载请使用 Windows 设置中的「应用」，记忆和设置会保留在本机。
@@ -76,7 +76,7 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 <details>
 <summary>使用压缩包安装</summary>
 
-如果无法运行安装程序，可下载 `Monika-windows.zip`：
+如果无法运行安装程序，可下载 `Monika-windows.zip`（约 63 MB）。此方式在安装时需要联网下载约 200 MB 组件，下载源较慢时自动切换至其他源（包括国内镜像）。
 
 1. 右键单击压缩包，选择「属性」，勾选「解除锁定」并单击「确定」，然后选择「全部解压缩」。请勿在压缩包内直接运行文件。
 2. 运行「安装.bat」。提示安装形象窗口时，输入 `y`。
