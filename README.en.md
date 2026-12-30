@@ -66,7 +66,7 @@ Python is included, so nothing else needs to be installed first. If you use loca
 
 The installer is in Chinese; the English meaning of each button is given in parentheses.
 
-1. Download `Still-Monika-Setup.exe` (about 252 MB) from [Releases](https://github.com/Mstwob/still-monika/releases/latest). If you cannot reach GitHub, see "Mirror downloads" below.
+1. Download `Still-Monika-Setup.exe` (about 253 MB) from [Releases](https://github.com/Mstwob/still-monika/releases/latest). If you cannot reach GitHub, see "Mirror downloads" below.
 2. Run the installer. If Windows shows "Windows protected your PC," see the [FAQ](#faq).
 3. Follow the steps: click 下一步 (Next), choose 我同意此协议 (I accept the agreement), and then click 安装 (Install). All required components are included, so neither an internet connection nor administrator rights are needed during installation.
 4. Click 完成 (Finish), and the app starts. On the 设置 (Settings) page, enter the API key for your model service, then click 保存并重启 (Save and restart).
@@ -83,7 +83,7 @@ These are public third-party mirrors of this project's GitHub release page. Thei
 
 The author does not run these mirrors, so check the file before you run it. Open PowerShell in your download folder and run the command below. The result should match the SHA-256 published on the [Releases](https://github.com/Mstwob/still-monika/releases/latest) page. For the current installer, it is:
 
-`d3ea4269231d0377b5ab7c7783523a87e62baf30df0542afc5eace9d02b8f8fd`
+`f359ea2c00571c0db30f8bb764a2e601d313b962366ac91209e4ff22f6c70e06`
 
 ```powershell
 Get-FileHash .\Still-Monika-Setup.exe
