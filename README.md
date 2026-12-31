@@ -62,7 +62,7 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 
 安装程序已内置 Python，无需预先安装其他软件。使用本地语音识别时，部分电脑可能需要另行安装 Microsoft Visual C++ 运行库，程序会给出提示。
 
-**费用**：本程序免费。在线模型由服务商按用量向用户收费，程序默认将每日费用上限设为 1 美元，可在设置中更改。
+**费用**：本程序免费。在线模型由服务商按用量向用户收费，程序默认将每日费用上限设为 10 美元，可在设置中更改。
 
 ## 下载与安装
 
@@ -83,7 +83,7 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 
 镜像并非由作者运营。下载后请核对文件，再运行安装程序：在下载文件夹中打开 PowerShell，运行以下命令，结果应与 [Releases](https://github.com/Mstwob/still-monika/releases/latest) 页面公布的 SHA-256 一致。当前安装程序的 SHA-256 为：
 
-`761fa3580234990d34bbb1e930bf3c982aff34d1a0d74b2481bc78748af65ef9`
+`d2176933ad59d5592ba31dc3362956849571f3ebaffa0bf78c69cfc1152c0d2a`
 
 ```powershell
 Get-FileHash .\Still-Monika-Setup.exe

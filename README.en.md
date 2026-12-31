@@ -60,7 +60,7 @@ Still Monika is a desktop app that runs locally on your Windows PC. Monika chats
 
 Python is included, so nothing else needs to be installed first. If you use local speech recognition, some computers may also need the Microsoft Visual C++ runtime; the app will tell you if it is missing.
 
-**Cost:** The app is free. Online models are billed to you by the provider based on usage. The app sets a daily spending limit of US$1 by default, which you can change in Settings.
+**Cost:** The app is free. Online models are billed to you by the provider based on usage. The app sets a daily spending limit of US$10 by default, which you can change in Settings.
 
 ## Download and installation
 
@@ -83,7 +83,7 @@ These are public third-party mirrors of this project's GitHub release page. Thei
 
 The author does not run these mirrors, so check the file before you run it. Open PowerShell in your download folder and run the command below. The result should match the SHA-256 published on the [Releases](https://github.com/Mstwob/still-monika/releases/latest) page. For the current installer, it is:
 
-`761fa3580234990d34bbb1e930bf3c982aff34d1a0d74b2481bc78748af65ef9`
+`d2176933ad59d5592ba31dc3362956849571f3ebaffa0bf78c69cfc1152c0d2a`
 
 ```powershell
 Get-FileHash .\Still-Monika-Setup.exe
