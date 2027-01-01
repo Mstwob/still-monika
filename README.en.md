@@ -83,7 +83,7 @@ These are public third-party mirrors of this project's GitHub release page. Thei
 
 The author does not run these mirrors, so check the file before you run it. Open PowerShell in your download folder and run the command below. The result should match the SHA-256 published on the [Releases](https://github.com/Mstwob/still-monika/releases/latest) page. For the current installer, it is:
 
-`de285d525bab44f812f8dc4aedc90b1ee0b7d5e3c40ce403531314d5a190b9a3`
+`35d5f6425b9afa39042373f7e47115ac9ebf0620d119023a605ad55e5d520a4a`
 
 ```powershell
 Get-FileHash .\Still-Monika-Setup.exe

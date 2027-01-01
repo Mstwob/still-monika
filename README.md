@@ -83,7 +83,7 @@ Still Monika 是一款 Windows 桌面程序。Monika 能够进行文字和语音
 
 镜像并非由作者运营。下载后请核对文件，再运行安装程序：在下载文件夹中打开 PowerShell，运行以下命令，结果应与 [Releases](https://github.com/Mstwob/still-monika/releases/latest) 页面公布的 SHA-256 一致。当前安装程序的 SHA-256 为：
 
-`de285d525bab44f812f8dc4aedc90b1ee0b7d5e3c40ce403531314d5a190b9a3`
+`35d5f6425b9afa39042373f7e47115ac9ebf0620d119023a605ad55e5d520a4a`
 
 ```powershell
 Get-FileHash .\Still-Monika-Setup.exe
