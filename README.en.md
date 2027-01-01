@@ -83,7 +83,7 @@ These are public third-party mirrors of this project's GitHub release page. Thei
 
 The author does not run these mirrors, so check the file before you run it. Open PowerShell in your download folder and run the command below. The result should match the SHA-256 published on the [Releases](https://github.com/Mstwob/still-monika/releases/latest) page. For the current installer, it is:
 
-`d7ad6bea894a9f9ed199c65115aab0f5b96f58f5a2eb18d8b2f4b96576ff98d4`
+`de285d525bab44f812f8dc4aedc90b1ee0b7d5e3c40ce403531314d5a190b9a3`
 
 ```powershell
 Get-FileHash .\Still-Monika-Setup.exe
@@ -113,11 +113,14 @@ The app checks for updates once a day and installs them only after you confirm. 
 ## Privacy and security
 
 - **Your data stays on your computer.** Memories, conversations, and API keys are stored locally. The author does not collect any data.
-- **What is sent to third parties:** When you use an online model, cloud speech, Telegram, or a connected service, your conversations and any related screenshots, files, and recordings are sent to the providers you choose.
+- **What is sent to third parties:** With every message, your conversation, related memories, the titles of the programs and windows in use, and the name of any media that is playing are sent to the model service you choose. When Monika looks at the screen, operates the computer, or works with files, the screenshots and file contents needed are sent as well. If you use a relay service, all of this also passes through it. You can stop window and media information from being sent in Settings (「感知用户活动状态」).
+- **Screen companion** (off by default): While it is on, the current window is sent to the model service whenever the picture changes and whenever you talk to Monika. An eye icon is shown at the top of the window; click it to stop.
+- **Speech, Telegram, and connected services:** Recordings are sent to the speech recognition service, and to your other configured services if the first one is unavailable. They are not sent if you choose 「本地」 (local). Telegram and connected services receive the content that passes through them.
 - **Default text-to-speech:** If you have not entered a key for another speech service, spoken replies use Microsoft's online voices (edge-tts), and the text to be spoken is sent to Microsoft. Replies to typed messages are not read aloud by default.
 - **Other connections:** The app contacts GitHub to check for updates, or a public third-party mirror if GitHub is unreachable (the mirror can see your IP address; every update must pass signature verification, and you can turn mirrors off in Settings). It also contacts official servers or mirrors to download components and speech models.
 - **Confirmation before running commands:** Sensitive actions require your approval, and the prompt shows the exact command. These include deleting or overwriting existing files, sending data out, installing or removing software, changing system settings, closing programs, and reading passwords or keys. Everyday actions such as creating files, copying, and opening programs run directly. Commands are recognized by how they are written, so some may be missed. You can also turn on a sandbox that runs unrecognized commands without network access and without access to your files.
 - **Screenshot blocklist:** Password managers, chat apps, and windows whose titles contain keywords such as "bank" or "PayPal" are blacked out in screenshots. Matching is based on app names and window titles, so some windows may be missed. You can edit the list.
+- **Who this is for:** Monika is an AI program, not a real person. This app is intended for adults (18 or older) and is no substitute for professional mental health or medical care. If you are thinking about suicide or self-harm, please contact a local crisis line or emergency services. In mainland China, call 12356 (hours vary by region), or 120 or 110 in an emergency.
 - **Please be careful:** This app can run commands and control your keyboard and mouse, and the model can make mistakes. Read each prompt before approving it, and back up important files.
 
 ## Testing status
