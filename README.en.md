@@ -83,7 +83,7 @@ These are public third-party mirrors of this project's GitHub release page. Thei
 
 The author does not run these mirrors, so check the file before you run it. Open PowerShell in your download folder and run the command below. The result should match the SHA-256 published on the [Releases](https://github.com/Mstwob/still-monika/releases/latest) page. For the current installer, it is:
 
-`4027a62e45772bb3d9d6ae8b5857229804d9f564d3540fb1e5386d4472371792`
+`c3c2af2556244806bcb66c7a1506ec920aebe70b2ce8548ab2b5a6022efa3d36`
 
 ```powershell
 Get-FileHash .\Still-Monika-Setup.exe
@@ -116,6 +116,7 @@ The app checks for updates once a day and installs them only after you confirm. 
 - **What is sent to third parties:** With every message, your conversation, related memories, the titles of the programs and windows in use, and the name of any media that is playing are sent to the model service you choose. When Monika looks at the screen, operates the computer, or works with files, the screenshots and file contents needed are sent as well. If you use a relay service, all of this also passes through it. You can stop window and media information from being sent in Settings (「感知用户活动状态」).
 - **Screen companion** (off by default): While it is on, the current window is sent to the model service whenever the picture changes and whenever you talk to Monika. An eye icon is shown at the top of the window; click it to stop.
 - **Speech, Telegram, and connected services:** Recordings are sent to the speech recognition service, and to your other configured services if the first one is unavailable. They are not sent if you choose 「本地」 (local). Telegram and connected services receive the content that passes through them.
+- **Web search:** Search terms are sent to the search API of the selected model service. If that service has no search API, they are sent to search websites (360 Search and Bing).
 - **Default text-to-speech:** If you have not entered a key for another speech service, spoken replies use Microsoft's online voices (edge-tts), and the text to be spoken is sent to Microsoft. Replies to typed messages are not read aloud by default.
 - **Other connections:** The app contacts GitHub to check for updates, or a public third-party mirror if GitHub is unreachable (the mirror can see your IP address; every update must pass signature verification, and you can turn mirrors off in Settings). It also contacts official servers or mirrors to download components and speech models.
 - **Confirmation before running commands:** Sensitive actions require your approval, and the prompt shows the exact command. These include deleting or overwriting existing files, sending data out, installing or removing software, changing system settings, closing programs, and reading passwords or keys. Everyday actions such as creating files, copying, and opening programs run directly. Commands are recognized by how they are written, so some may be missed. You can also turn on a sandbox that runs unrecognized commands without network access and without access to your files.
@@ -124,6 +125,8 @@ The app checks for updates once a day and installs them only after you confirm. 
 - **Please be careful:** This app can run commands and control your keyboard and mouse, and the model can make mistakes. Read each prompt before approving it, and back up important files.
 
 ## Testing status
+
+**2027.1.5 is a test release.** Background tasks, web search, and the proactive chat frequency setting are new, have had only limited real-world testing, and may have problems. If something goes wrong, please report it with a screenshot.
 
 Installation, startup, chat, updates, failure recovery, and shutdown have passed automated tests on Windows Server 2022 and 2025 machines provided by GitHub. The chat test uses a simulated model. Windows 10, voice features, multiple monitors, and compatibility with antivirus software have not been fully verified on physical PCs.
 
