@@ -2,8 +2,6 @@
 
 # Still Monika
 
-**依然是莫妮卡**
-
 *An AI companion who lives on your desktop*
 
 在本地运行的 AI 伴侣与个人助理
